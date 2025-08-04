@@ -1,0 +1,21 @@
+{
+  "name": "face_classifier",
+  "version": "1.0.0",
+  "description": "写真から顔を検出し、同一人物の写真を自動的に分類するPythonアプリケーションです。",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint:md": "markdownlint README.md",
+    "lint:md:fix": "markdownlint --fix README.md"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "markdownlint-cli": "^0.45.0"
+  }
+}

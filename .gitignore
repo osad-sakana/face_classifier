@@ -150,3 +150,7 @@ cython_debug/
 
 # Classification output
 classified_photos/
+
+# Node modules
+node_modules/
+package-lock.json

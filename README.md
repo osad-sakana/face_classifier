@@ -19,17 +19,20 @@
 ## インストール
 
 1. **リポジトリをクローン**
+
    ```bash
    git clone <repository-url>
    cd face_classifier
    ```
 
 2. **Poetryで依存関係をインストール**
+
    ```bash
    poetry install
    ```
 
 3. **仮想環境をアクティベート**
+
    ```bash
    poetry shell
    ```
@@ -74,7 +77,8 @@ python main.py --tolerance 0.8
 ## ディレクトリ構造
 
 ### 実行前
-```
+
+```text
 face_classifier/
 ├── input_photos/          # ここに分類したい写真を配置
 │   ├── photo1.jpg
@@ -84,7 +88,8 @@ face_classifier/
 ```
 
 ### 実行後
-```
+
+```text
 face_classifier/
 ├── input_photos/          # 元の写真（変更されません）
 ├── classified_photos/     # 分類結果
@@ -121,6 +126,7 @@ face_classifier/
 ## ログ
 
 実行時に以下のファイルが生成されます：
+
 - `face_classifier.log`: 詳細なログファイル
 
 ## 開発者向け
@@ -143,7 +149,7 @@ poetry run flake8 src/ tests/ main.py
 
 ### プロジェクト構造
 
-```
+```text
 face_classifier/
 ├── src/
 │   ├── __init__.py
@@ -165,6 +171,7 @@ face_classifier/
 ### よくある問題
 
 1. **依存関係のインストールエラー**
+
    ```bash
    # システムの依存関係が不足している場合
    # Ubuntu/Debian:
